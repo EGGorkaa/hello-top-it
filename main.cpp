@@ -2,6 +2,6 @@
 int main()
 {
 std::cout<<"Hello, World!";
-std::cout<<"\n";
+std::cout<<"Yo WA?\n";
 }
 
